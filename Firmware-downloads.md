@@ -21,7 +21,7 @@ It contains no modifications except for pre-set password _cleaner_ to login via 
 
 ## Stock firmware
 
-Origin versions of firmware are located in _stock_root/_ sub-directory for corresponding generation of the device, i.e. [gen1](https://vacuumz.info/download/gen1/stock/) for v1 and [gen2](https://vacuumz.info/download/gen2/stock/) for S50/55.
+Origin versions of firmware are located in _stock/_ sub-directory for corresponding generation of the device, i.e. [gen1](https://vacuumz.info/download/gen1/stock/) for v1 and [gen2](https://vacuumz.info/download/gen2/stock/) for S50/55.
 
 ## Xiaomi CDN
 
