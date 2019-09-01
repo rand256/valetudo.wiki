@@ -5,7 +5,7 @@ The firmware archive for Roborock vacuums is available at [vacuumz.info](https:/
 Modified versions of firmware are located in root directories for corresponding generation of the device, i.e. [gen1](https://vacuumz.info/download/gen1/) for v1 and [gen2](https://vacuumz.info/download/gen2/) for S50/55.
 
 Notable changes:
-* On SSH connect shows general device information (IP, DID, current, token, FW version etc);
+* Shows general device information (IP, DID, current, token, FW version etc) on SSH connect;
 * Users _cleaner_ and _root_ have preset password _cleaner_;
 * Pre-installed packages: wget, nano, htop, bbe, snmpd and Valetudo v0.2.3 (sorry);
 * adbd replaced with full-featured one;
@@ -23,7 +23,7 @@ It contains no modifications except for pre-set password _cleaner_ to login via 
 
 Origin versions of firmware are located in _stock_root/_ sub-directory for corresponding generation of the device, i.e. [gen1](https://vacuumz.info/download/gen1/stock/) for v1 and [gen2](https://vacuumz.info/download/gen2/stock/) for S50/55.
 
-## Firmware from Xiaomi CDN
+## Xiaomi CDN
 
 If you don't trust the vacuums FW archive site but trust Xiaomi, you can download the firmware directly from its CDN.
 
