@@ -43,7 +43,7 @@ If you're OK with using pre-built binary, start with downloading latest valetudo
 
 Next if you are to use GUI file manager, you'll need to unpack _.tar.gz_ archive since current releases are compressed. Then upload _valetudo_ binary to _/usr/local/bin_ path on the vacuum and make sure it has the executable permissions (744) set. 
 
-Or, if you're comfortable with SSH console, you can upload packed binary to the vacuum and unpack it on the device itself by using _tar zxf _filename__ command.
+Or, if you're comfortable with SSH console, you can upload packed binary to the vacuum and unpack it on the device itself by using _tar zxf _filename__ command, followed by moving the unpacked file into the aforementioned location.
 
 Next copy [valetudo.conf](https://github.com/rand256/valetudo/blob/testing/deployment/valetudo.conf) file to upstart scripts directory at _/etc/init_, this will make valetudo app start on the device's boot.
 
@@ -52,6 +52,6 @@ Then you need to _insert_ into existing files the next two files contents:
 * [hosts](https://github.com/rand256/valetudo/blob/testing/deployment/etc/hosts) append to the end of _/etc/hosts_ file;
 * [rc.local](https://github.com/rand256/valetudo/blob/testing/deployment/etc/rc.local) insert just before _exit 0_ line in the _/etc/rc.local_ file.
 
-When finished, just reboot the device either by long pressing "ON" bug button on the device itself until it shuts down and then quick clicking it again for device to boot, or by issuing _reboot_ command into SSH console.
+When finished, just reboot the device either by long pressing "ON" physical button on the device itself until it shuts down and then quick clicking it again for device to boot, or by issuing _reboot_ command into SSH console.
 
 After device reboots, you should be able to see Valetudo webGUI at http://your.vacuum.ip.address/ in your favorite browser.
