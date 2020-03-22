@@ -12,6 +12,6 @@ mv valetudo /usr/local/bin
 /etc/init/S11valetudo start
 ```
 
-Replace `<packed valetudo binary URL>` to complete link of current valetudo release found on Releases section of this site. At the time of writing it was https://github.com/rand256/valetudo/releases/download/0.9.0-beta2/valetudo.tar.gz.
+Replace `<packed valetudo binary URL>` to complete link of current valetudo release found on Releases section of this site, i.e. https://github.com/rand256/valetudo/releases/latest/download/valetudo.tar.gz.
 
 This way you'll immediately get updated valetudo RE version on your device. No reboots required.
