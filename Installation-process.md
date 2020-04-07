@@ -21,6 +21,8 @@ This guide will try to describe some important parts of an installation process.
 
 The simplest way to get the token is to install a modified version of _Mi Home_ app if you happen to have an Android smartphone. There are a few different mods you can find on the Internet, i.e. you can get a mod by _vevs_ [here](https://apkvision.com/app/modified-mi-home-by-vevs-38331/). It can not only setup the device to connect to your Wi-Fi network as a genuine Mi Home, but also shows the token.
 
+Here you can get an qt gui for windows [roborock-token](https://github.com/prinz3nroll3/roborock-token).
+
 If you are not an Android user, you may want to try using _BlueStacks_ Android emulator and installing _Mi Home_ mod there.
 
 After you've successfully got the token, you may want to uninstall this app since you won't need it anymore.
