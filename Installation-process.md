@@ -1,14 +1,15 @@
 1. [Overview](#overview)
-1. [Getting the token](#getting-the-token)
-1. [Downloading pre-rooted firmware](#downloading-pre-rooted-firmware)
-1. [Flashing firmware](#flashing-firmware)
+2. [Getting the token](#getting-the-token)
+3. [Downloading pre-rooted firmware](#downloading-pre-rooted-firmware)
+4. [Flashing firmware](#flashing-firmware)
     * [from Windows PC](#flashing-from-windows-pc)
     * [from macOS / Linux](#flashing-from-macos-or-linux)
     * [from Mobile Device](#flashing-from-mobile-device)
-1. [Installing Valetudo](#installing-valetudo)
+5. [Installing Valetudo](#installing-valetudo)
     * [from deb package](#install-from-deb-package)
     * [from binary archive](#install-from-binary-archive)
-1. [Installation complete](#installation-complete)
+6. [Installation complete](#installation-complete)
+7. (Optional) Install different language sound pack
 
 ## Overview
 
@@ -28,7 +29,7 @@ If you are not an Android user, you may want to try using _BlueStacks_ Android e
 
 After you've successfully got the token, you may want to uninstall this app since you won't need it anymore.
 
-macOS and Linux users may use [python-miio](https://github.com/rytilahti/python-miio).
+macOS and Linux users may use [python-miio](https://github.com/rytilahti/python-miio): `mirobo discover --handshake 1`
 
 ## Downloading pre-rooted firmware
 
@@ -97,3 +98,19 @@ When finished, just reboot the device either by long pressing "ON" physical butt
 
 ## Installation complete
 After device reboots, you should be able to see Valetudo webGUI at http://your-vacuum-ip-address/ in your favorite browser where you can setup the wifi connection.
+
+## (Optional) Install different language sound pack
+
+Wirth python-miio you can upload a language pack and install the sound file in your preferred language.
+
+1. Download a [language pack](https://vacuumz.info/download/voice/s5/)
+
+2. Get the ip and token
+
+   The ip and token has changed after updating the firmware, so get a new one: `mirobo discover --handshake 1`
+
+3. Install language sound pack:
+
+   `mirobo --ip ROBO_IP_ADDRESS --token ROBO_TOKEN install-sound FILENAME.pkg`
+
+   Replace `ROBO_IP_ADRDESS`, `ROBO_TOKEN`, `FILENAME.pkg` with your credentials.
