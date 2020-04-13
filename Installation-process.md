@@ -27,7 +27,7 @@ If you are not an Android user, you may want to try using _BlueStacks_ Android e
 
 After you've successfully got the token, you may want to uninstall this app since you won't need it anymore.
 
-macOS and Linux users may use [Python-mirobo](https://github.com/haim0n/python-mirobo).
+macOS and Linux users may use [python-miio](https://github.com/rytilahti/python-miio).
 
 ## Downloading pre-rooted firmware
 
