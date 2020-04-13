@@ -73,6 +73,8 @@ If you're OK with using pre-built binary, start with downloading latest valetudo
 
 ### Install from deb package
 
+If you have used a pre-rooted firmware that included Valetudo, you can skip this step and continue continue to "Installation complete".
+
 This is the fastest way, you need to download a _*.deb_ file and put it onto the device. After that just do SSH login as root and issue the `dpkg -i /path/to/file.deb` command. This will install the required files to correct places. Next you just need to restart the vacuum either by issuing `reboot` command or by physical button on the device.
 
 ### Install from binary archive
@@ -93,5 +95,4 @@ Then you need to _insert_ into existing files the next two files contents:
 When finished, just reboot the device either by long pressing "ON" physical button on the device itself until it shuts down and then quick clicking it again for device to boot, or by issuing _reboot_ command into SSH console.
 
 ## Installation complete
-
-After device reboots, you should be able to see Valetudo webGUI at http://your.vacuum.ip.address/ in your favorite browser.
+After device reboots, you should be able to see Valetudo webGUI at http://your-vacuum-ip-address/ in your favorite browser where you can setup the wifi connection.
