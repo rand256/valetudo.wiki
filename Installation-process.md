@@ -43,7 +43,7 @@ Some may want to use [dustBuilder](https://dustbuilder.xvm.mit.edu/) service to 
 
 ## Flashing firmware
 
-### flashing from Windows PC
+### Flashing from Windows PC
 
 To flash the firmware under Windows there's a tool called [WIN-MIROBO](https://fs.erinome.net/tools/win-mirobo-1.1.0-min.zip). To use it, unzip to any folder and edit file called win-mirobo.ini. You need to specify the IP-address of the vacuum (that it got from Wi-Fi router) and its _token_.
 
@@ -53,7 +53,13 @@ To successfully begin firmware installation you may need to temporary disable an
 
 Also you can flash custom sound packs using this tool.
 
-### flashing from Mobile Device
+### Flashing from macOS and Linux
+With [python-miio](https://github.com/rytilahti/python-miio) we can simply flash the firmware with the following command: `mirobo --ip ROBO_IP_ADRDESS --token ROBO_TOKEN update-firmware --ip YOUR_IP_ADDRESS FILENAME.pkg`
+
+Replace `ROBO_IP_ADRDESS`, `ROBO_TOKEN`, `YOUR_IP_ADDRESS` and `FILENAME.pkg` with your credentials.
+
+
+### Flashing from Mobile Device
 
 It is also possible to flash firmware using [XVacuum Firmware](https://forum.xda-developers.com/android/apps-games/app-xvacuum-firmware-xiaomi-vacuum-t3896526) app from your smartphone. This app is obviously not available from the official stores, it can be installed manually from the xda-developers.com site. Root access on the smartphone is not required for using it.
 
@@ -63,11 +69,11 @@ As long as you have rooted firmware on the vacuum, now you just need to place so
 
 If you're OK with using pre-built binary, start with downloading latest valetudo release from [releases section](https://github.com/rand256/valetudo/releases). If not, just proceed to [deployment](https://github.com/rand256/valetudo/tree/testing/deployment) section and follow the README there.
 
-### install from deb package
+### Install from deb package
 
 This is the fastest way, you need to download a _*.deb_ file and put it onto the device. After that just do SSH login as root and issue the `dpkg -i /path/to/file.deb` command. This will install the required files to correct places. Next you just need to restart the vacuum either by issuing `reboot` command or by physical button on the device.
 
-### install from binary archive
+### Install from binary archive
 
 In this case you need to download a _valetudo.tar.gz_ file.
 
