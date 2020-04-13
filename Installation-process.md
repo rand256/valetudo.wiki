@@ -101,13 +101,11 @@ After device reboots, you should be able to see Valetudo webGUI at http://your-v
 
 ## (Optional) Install different language sound pack
 
-Wirth python-miio you can upload a language pack and install the sound file in your preferred language.
+With python-miio you can upload a language pack and install the sound file in your preferred language.
 
 1. Download a [language pack](https://vacuumz.info/download/voice/s5/)
 
-2. Get the ip and token
-
-   The ip and token has changed after updating the firmware, so get a new one:
+2. Get the ip and token (They have changed after updating the firmware):
 
    `mirobo discover --handshake 1`
 
