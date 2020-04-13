@@ -3,6 +3,7 @@
 1. [Downloading pre-rooted firmware](#downloading-pre-rooted-firmware)
 1. [Flashing firmware](#flashing-firmware)
     * [from Windows PC](#flashing-from-windows-pc)
+    * [from macOS / Linux](#flashing-from-macos-or-linux)
     * [from Mobile Device](#flashing-from-mobile-device)
 1. [Installing Valetudo](#installing-valetudo)
     * [from deb package](#install-from-deb-package)
