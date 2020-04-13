@@ -56,9 +56,7 @@ Also you can flash custom sound packs using this tool.
 ### Flashing from macOS or Linux
 With [python-miio](https://github.com/rytilahti/python-miio) we can simply flash the firmware with the following command: 
 
-```
-mirobo --ip ROBO_IP_ADRDESS --token ROBO_TOKEN update-firmware --ip YOUR_IP_ADDRESS FILENAME.pkg
-```
+`mirobo --ip ROBO_IP_ADRDESS --token ROBO_TOKEN update-firmware --ip YOUR_IP_ADDRESS FILENAME.pkg`
 
 Replace `ROBO_IP_ADRDESS`, `ROBO_TOKEN`, `YOUR_IP_ADDRESS` and `FILENAME.pkg` with your credentials.
 
