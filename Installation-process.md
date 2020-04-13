@@ -101,18 +101,4 @@ After device reboots, you should be able to see Valetudo webGUI at http://your-v
 
 ## (Optional) Install different language sound pack
 
-### macOS / Linux
-
-With [python-miio](https://github.com/rytilahti/python-miio) you can upload a language pack and install the sound file in your preferred language.
-
-1. Download a [language pack](https://vacuumz.info/download/voice/s5/)
-
-2. Get the ip and token (They have changed after updating the firmware):
-
-   `mirobo discover --handshake 1`
-
-3. Install language sound pack:
-
-   `mirobo --ip ROBO_IP_ADDRESS --token ROBO_TOKEN install-sound FILENAME.pkg`
-
-   Replace `ROBO_IP_ADRDESS`, `ROBO_TOKEN`, `FILENAME.pkg` with your credentials.
+You can install a different [language pack](https://vacuumz.info/download/voice/s5/) within the webGUI on the "Sound & Voice" page.
