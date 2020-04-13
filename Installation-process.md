@@ -97,11 +97,13 @@ Then you need to _insert_ into existing files the next two files contents:
 When finished, just reboot the device either by long pressing "ON" physical button on the device itself until it shuts down and then quick clicking it again for device to boot, or by issuing _reboot_ command into SSH console.
 
 ## Installation complete
-After device reboots, you should be able to see Valetudo webGUI at http://your-vacuum-ip-address/ in your favorite browser where you can setup the wifi connection.
+After device reboots, you should be able to see Valetudo webGUI at http://your-vacuum-ip-address/ in your browser. Probably the first thing you want to configure is the wifi settings. Please note that after that the ip address of your vacuum will probably change.
 
 ## (Optional) Install different language sound pack
 
-With python-miio you can upload a language pack and install the sound file in your preferred language.
+### macOS / Linux
+
+With [python-miio](https://github.com/rytilahti/python-miio) you can upload a language pack and install the sound file in your preferred language.
 
 1. Download a [language pack](https://vacuumz.info/download/voice/s5/)
 
