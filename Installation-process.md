@@ -9,7 +9,7 @@
     * [from deb package](#install-from-deb-package)
     * [from binary archive](#install-from-binary-archive)
 6. [Installation complete](#installation-complete)
-7. (Optional) Install different language sound pack
+7. [(Optional) Install different language sound pack](#optional-install-different-language-sound-pack)
 
 ## Overview
 
@@ -107,7 +107,9 @@ Wirth python-miio you can upload a language pack and install the sound file in y
 
 2. Get the ip and token
 
-   The ip and token has changed after updating the firmware, so get a new one: `mirobo discover --handshake 1`
+   The ip and token has changed after updating the firmware, so get a new one:
+
+   `mirobo discover --handshake 1`
 
 3. Install language sound pack:
 
