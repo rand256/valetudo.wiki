@@ -7,11 +7,13 @@ Anyway, to correctly replace valetudo RE binary with a new version, login to SSH
 ```
 /etc/init/S11valetudo stop
 cd /mnt/data/valetudo
-wget -O - <packed valetudo binary URL> | tar zxf -
-mv valetudo /usr/local/bin
+wget <URL to valetudo.tar.gz file>
+tar xvzf valetudo.tar.gz
+rm valetudo.tar.gz
+mv valetudo /usr/local/bin/
 /etc/init/S11valetudo start
 ```
 
-Replace `<packed valetudo binary URL>` to complete link of current valetudo release found on Releases section of this site, i.e. https://github.com/rand256/valetudo/releases/latest/download/valetudo.tar.gz.
+Replace `<URL to valetudo.tar.gz file>` to complete link of current valetudo release found on Releases section of this site, i.e. https://github.com/rand256/valetudo/releases/latest/download/valetudo.tar.gz.
 
 This way you'll immediately get updated valetudo RE version on your device. No reboots required.
