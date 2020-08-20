@@ -1,6 +1,6 @@
 In Arbeit!
 
-**Topic**: valetudo/rockrobo/command
+## **Topic**: valetudo/rockrobo/command
 
 |Payload   |Beschreibung   |
 |---|---|
@@ -9,8 +9,16 @@ In Arbeit!
 |pause   |Reinigung pausieren   |
 |locate |Roboter ruft "ich bin hier"|
 |return_to_base|Zurück zur Basis|
+|return_home|Zurück zur Basis|
+|battery|Batteriestatus anfordern|
+|status|Status anfordern|
+|clean_spot|Spotreinigung an aktueller Stelle starten (nicht in Basis möglich)|
+|fan_speed|Saugstärke einstellen|
 
-**Topic**: valetudo/rockrobo/custom_command
+
+"set_fan_speed_topic":"valetudo/rockrobo/set_fan_speed","fan_speed_list
+## **Topic**: valetudo/rockrobo/custom_command
+
 Payload als JSON:
 
 ### Raumreinigung 
