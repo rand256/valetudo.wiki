@@ -13,4 +13,13 @@ In Arbeit!
 **Topic**: valetudo/rockrobo/custom_command
 |Payload   |Beschreibung   |
 |---|---|
-|segmented_cleanup|Reinigung starten   |
+|JSON|Raumreinigung für Raum mit Id 16; "Flur" und Raum mit Id 18 starten|
+    {
+      "command": "segmented_cleanup",
+      "segment_ids": [
+        16,
+        "Flur",
+        18
+      ],
+      "repeats": 1
+    }
