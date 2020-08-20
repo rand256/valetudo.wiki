@@ -16,7 +16,17 @@ In Arbeit!
 |fan_speed|Saugstärke einstellen|
 
 
-"set_fan_speed_topic":"valetudo/rockrobo/set_fan_speed","fan_speed_list
+## **Topic**: valetudo/rockrobo/set_fan_speed
+
+|Payload   |Beschreibung   |
+|---|---|
+|min |Minimal|
+|medium | Mittel |
+|high| Hoch |
+|max|Maximum|
+|mop|minimalste Saugleistung zum Wischen|
+
+
 ## **Topic**: valetudo/rockrobo/custom_command
 
 Payload als JSON:
