@@ -44,3 +44,10 @@ für Raum mit Id 16; "Flur" und Raum mit Id 18 starten
       ],
       "repeats": 1
     }
+
+### Karte laden
+
+    {
+	"command": "load_map",
+	"name": "Floor1"
+    }
