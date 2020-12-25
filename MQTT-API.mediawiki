@@ -116,6 +116,132 @@ rowspan="3"| ''play_sound'' || ''file'' (string) || Plays ''local'' file using d
 
 == Output topics ==
 
+=== Topic: valetudo/rockrobo/state ===
+
+This is a topic where general device state is published.
+
+{|
+! Field !! Description
+|-
+| state || Current device state
+|-
+| battery_level || Current battery level in percents
+|-
+| fan_speed || Currently selected fan mode
+|}
+
+=== Topic: valetudo/rockrobo/attributes ===
+
+This is a topic where different device attributes are being published.
+
+{|
+! Field !! Description
+|-
+| mainBrush ||rowspan="4"| Current consumables timers values of each available category
+|-
+| sideBrush
+|-
+| filter
+|-
+| sensor
+|-
+| currentCleanTime ||rowspan="2"| Duration and area of currently running (or last finished) cleaning
+|-
+| currentCleanArea
+|-
+| cleanTime ||rowspan="3"| Summary duration and area of all the cleaning done by this device for all the time, as well as the number of distinct cleanings
+|-
+| cleanArea
+|-
+| cleanCount
+|-
+| last_run_stats || The object containing summary information about last finished cleaning
+|-
+| bin_in_time || Number of seconds the dustbin was in use during cleanings since the last removal
+|-
+| last_bin_out || Time mark of the last time the dustbin was removed
+|-
+| last_bin_full || Time mark of the last time the device send ''dustbin full'' notification
+|-
+| last_loaded_map || The object containing information of the last manually loaded map
+|-
+| state || Current device state in HA state terms
+|-
+| valetudo_state || Current device state in firmware terms
+|}
+
+Description of ''last_run_stats'' object:
+
+{|
+! Field !! Description
+|-
+| startTime || Time mark of the beginning of this cleaning
+|-
+| endTime || Time mark of the ending of this cleaning
+|-
+| duration || Duration of this cleaning in seconds
+|-
+| area || The area cleaned during this run
+|-
+| errorCode || Code of an error if this cleaning was interrupted
+|-
+| errorDescription || Readable description of an error
+|-
+| finishedFlag || Boolean flag showing whether this cleaning was successfully finished or interrupted
+|}
+
+Description of ''last_loaded_map'' object:
+
+{|
+! Field !! Description
+|-
+| name || The user-defined name of the map that was loaded
+|-
+| date || Time mark when this map was loaded
+|}
+
+Description of ''valetudo_state '' object:
+
+{|
+! Field !! Description
+|-
+| id || numerical device state in firmware codes
+|-
+| name || Readable description of this state
+|}
+
+=== Topic: valetudo/rockrobo/destinations ===
+
+This is a special topic where available destinations the device knows about can be published by user request.
+
+{|
+! Field !! Description !! Example
+|-
+| spots || All pre-saved spots in array of objects. || <pre>[{"name": "test", "coordinates": [25318,25258]}, {"name": "another", "coordinates": [25200,25600]}]</pre>
+|-
+| zones || All pre-saved spots in array of objects. || <pre>[{"name": "My zone", "coordinates": [[20600,24800,21350,25200,1], [19600,21650,22400,24950,1]]}</pre>
+|-
+| rooms || All available rooms in array of objects. || <pre>[{"name": "My room", "id":22}, {"name": "Area-51", "id":24}]</pre>
+|}
+
+Spot ''coordinates'' array simply defines the (x,y) coordinates of a spot.
+
+Zone ''coordinates'' is array of arrays, where each of inner array sequentially defines two pairs of points (upper left corner and lower right corner) and a number of iterations - in other words repeats how many times to clean this (sub-)zone.
+
+Rooms objects simply shows user-defined room name and the digital id of the room.
+
 === Topic: valetudo/rockrobo/command_status ===
 
-This is a special read-only topic, where the device will post logs about how successive the requested commands were run, and may as well post errors occurred while doing MQTT operations.
+This is a special topic, where the device will post logs about how successive the requested commands were run, and may as well post errors occurred while doing MQTT operations.
+
+{|
+! Field !! Description
+|-
+| command || Related command or function which initiated this entry
+|-
+| message || Informative part or ''null'' if error happened
+|-
+| error || Error description or ''null'' if there was no error
+|-
+| updated || Time mark of the event
+|}
