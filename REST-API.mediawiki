@@ -1,5 +1,6 @@
 This is an attempt to create a description for REST API used in '''Valetudo RE'''.
-Note that MAY and probably WILL change over time without further notice.
+
+Note that it MAY and probably WILL change over time WITHOUT further notice.
 
 Currently this list matches RE release '''0.10.0'''.
 
@@ -171,7 +172,7 @@ rowspan="2"| /api/timezone || GET || &nbsp; || Returns currently set timezone fr
 |-
 | /api/start_cleaning_zone || PUT || * array of arrays of ints || Starts zoned cleaning specified with ''[zone1,zone2,...]'' where each ''zone'' is ''[x1,y1,x2,y2,iterations]''
 |-
-| /api/start_cleaning_zone_by_name || PUT || * array of strings || Starts zoned cleaning with specified pre-saved zone names list
+| /api/start_cleaning_zone_by_name || PUT || * array of strings || Starts zoned cleaning with specified pre-saved zone names list. <br>''NOTE: it is temporarily broken in 0.10.0''
 |-
 rowspan="2"| /api/zones || GET || &nbsp; || Returns pre-saved zoned list
 |-
