@@ -172,7 +172,7 @@ rowspan="2"| /api/timezone || GET || &nbsp; || Returns currently set timezone fr
 |-
 | /api/start_cleaning_zone || PUT || * array of arrays of ints || Starts zoned cleaning specified with ''[zone1,zone2,...]'' where each ''zone'' is ''[x1,y1,x2,y2,iterations]''
 |-
-| /api/start_cleaning_zone_by_name || PUT || * array of strings || Starts zoned cleaning with specified pre-saved zone names list. <br>''NOTE: it is temporarily broken in 0.10.0''
+| /api/start_cleaning_zone_by_name || PUT || * array of strings || Starts zoned cleaning with specified pre-saved zone names list
 |-
 rowspan="2"| /api/zones || GET || &nbsp; || Returns pre-saved zoned list
 |-
@@ -312,6 +312,6 @@ rowspan="2"| /api/system_config || GET || &nbsp; || Returns ''system'' section o
 * postCleaning (0, 1 or {x,y})
 | Specifies what the device should do either after performing a goto or cleaning. If ''gotoSpot'' is set, the spot cleaning will be run upon arriving to target point. If ''postCleaning'' is set to ''0'' - device will stop after cleaning, if set to ''1'' - return to the base, ''{x,y}'' - go to the location at ''(x,y)''.
 |-
-| /api/get_config || GET || &nbsp; || Return full valetudo configuration
+| /api/get_config || GET || &nbsp; || Returns complete valetudo configuration
 |}
 
