@@ -103,7 +103,7 @@ rowspan="3"| ''segmented_cleanup'' || ''segment_ids'' (array of strings or ints)
 |-
 | ''get_destinations'' || &nbsp; || Publishes available zones, spots and rooms to ''valetudo/rockrobo/destinations'' topic
 |-
-rowspan="3"| ''play_sound'' || ''file'' (string) || Plays ''local'' file using default sound player, which supports only wav files ||rowspan="3"| <pre>{
+rowspan="3"| ''play_sound'' || ''file'' (string) || Plays ''local'' file using default sound player, which supports only wav files. Use a string ''none'' to stop currently running playback ||rowspan="3"| <pre>{
 "command": "play_sound",
 "location": "http://192.168.1.10/audio.mp3",
 "volume": 0.75
