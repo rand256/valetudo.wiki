@@ -35,7 +35,7 @@ macOS and Linux users may use [python-miio](https://github.com/rytilahti/python-
 
 There are several locations where you can download a pre-rooted firmware.
 
-Some links are provided on the [firmware downloads](https://github.com/rand256/valetudo/wiki/Firmware-downloads) page.
+Some links are provided on the [firmware downloads](https://linkify.me/I15EBJ1) page.
 
 If you use vacuumz.info images, you may choose between modded firmware or just pre-rooted ones: they both have pre-set password _cleaner_ for user root on SSH.
 
@@ -47,7 +47,7 @@ Some may want to use [dustBuilder](https://dustbuilder.xvm.mit.edu/) service to 
 
 ### Flashing from Windows PC
 
-To flash the firmware under Windows there's a tool called [WIN-MIROBO](https://fs.erinome.net/tools/win-mirobo-1.1.0-min.zip). To use it, unzip to any folder and edit file called win-mirobo.ini. You need to specify the IP-address of the vacuum (that it got from Wi-Fi router) and its _token_.
+To flash the firmware under Windows there's a tool called [WIN-MIROBO](https://linkify.me/oOGebA7). To use it, unzip to any folder and edit file called win-mirobo.ini. You need to specify the IP-address of the vacuum (that it got from Wi-Fi router) and its _token_.
 
 Next you need to put firmware image file to _firmwares_ folder. Then just run win-mirobo.bat (it doesn't require admin permissions). It will run a console application, all the menu options are self-explanatory.
 
