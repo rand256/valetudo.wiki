@@ -140,6 +140,20 @@ rowspan="3"| ''play_sound'' || ''file'' (string) || Plays ''local'' file using d
 | ''location'' (string) || Plays either local or remote file. ''Requires preinstalled sox player''
 |-
 | ''volume'' (float) || Changes the volume for current playback. This is optional. ''Requires preinstalled sox player''
+|-
+rowspan="4"| ''remote_control'' || ''angle'' (float) || Sends a RC mode command to the device. Starting and stopping RC mode is done automatically, you can try sending multiple commands in a row. This parameter defines the angle to turn at, zero means don't rotate. Applicable values are from -3.14 to 3.14||rowspan="4"| <pre>{
+"command": "remote_control",
+"angle": -1.3,
+"velocity": 0.0,
+"duration": 1000,
+"startdelay": 7500
+}</pre>
+|-
+| ''velocity'' (float) || Defines the speed to move at, zero means don't move. Applicable values are from -0.3 to 0.3
+|-
+| ''duration'' (int) || Defines for how long to operate in this mode in milliseconds. Probably makes sense only when moving, but who knows?
+|-
+| ''startdelay'' (int) || A workaround parameter which means for how long to wait in milliseconds before sending the first internal RC command after turning the RC mode on. We need this because it seems all RC commands sent when device isn't ready are being ignored. This is optional and default is 8 seconds. You can try lower values if you feel your device is faster than mine.
 |}
 
 == Output topics ==
