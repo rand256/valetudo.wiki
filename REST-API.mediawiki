@@ -2,7 +2,7 @@ This is an attempt to create a description for REST API used in '''Valetudo RE''
 
 Note that it MAY and probably WILL change over time WITHOUT further notice.
 
-Currently this list matches RE release '''0.10.0'''.
+Currently this list matches RE release '''0.10.8'''.
 
 {|
 ! Route !! Method !! Parameters !! Description
@@ -272,6 +272,13 @@ rowspan="2"| /api/ssh_keys || GET || &nbsp; || Returns ssh keys authorized for l
 * duration (int)
 * sequenceId (int)
 | Controls the device manually while in the corresponding mode.
+|-
+| /api/auto_manual_control|| PUT
+|
+* angle (float)
+* velocity (float)
+* duration (int)
+| Controls the device manually, but this will automagically call start and end RC mode and autogenerate sequence ids. This can be called multiple times in a row to have a chain of RC commands to be run.
 |-
 rowspan="2"| /api/carpet_mode || GET || &nbsp; || Returns current ''carpet_mode'' parameters
 |-
