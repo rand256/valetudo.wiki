@@ -1,7 +1,7 @@
 This is an attempt to create a description for MQTT API used in Valetudo RE. 
 Note that it probably won't change over time.
 
-Currently this list matches RE release 0.10.0.
+Currently this list matches RE release 0.10.8.
 
 == Input topics ==
 
@@ -52,7 +52,7 @@ Here are more advanced commands that have additional parameters and should be se
 {|
 ! Command !! Parameters !! Description !! Example payload
 |-
-rowspan="2"| ''zoned_cleanup'' || ''zone_ids'' (array of strings or objects) || Sends the device to zone cleaning. This parameter specifies the zones to be cleaned, may include both strings with plain zone names and objects like ''{"id":"name","repeats":2}'', where ''id'' is zone name and ''repeats'' is number of iterations ||rowspan="2"|<pre>{
+rowspan="3"| ''zoned_cleanup'' || ''zone_ids'' (array of strings or objects) || Sends the device to zone cleaning. This parameter specifies the zones to be cleaned, may include both strings with plain zone names and objects like ''{"id":"name","repeats":2}'', where ''id'' is zone name and ''repeats'' is number of iterations ||rowspan="3"|<pre>{
 "command": "zoned_cleanup",
 "zone_ids": [
    "Foo",
@@ -63,6 +63,27 @@ rowspan="2"| ''zoned_cleanup'' || ''zone_ids'' (array of strings or objects) || 
 ],
 "afterCleaning": "Stop"
 }</pre>
+OR
+<pre>{
+"command": "zoned_cleanup",
+"zone_coordinates": [
+   {
+        "x1": 123,
+        "y1": 234,
+        "x2": 345,
+        "y2": 456
+   },
+   {
+        "x1": 567,
+        "y1": 678,
+        "x2": 789,
+        "y2": 890,
+        "repeats": 2
+   }
+]
+}</pre>
+|-
+| ''zone_coordinates'' (array of objects) || Alternative way to specify zones to clean, you don't need to have predefined zones to use this. Just drop an array of zones which should be cleaned. Each zone is defined as object like ''{"x1": 123, "y1": 234, "x2": 345, "y2": 456, "repeats":2}'', where coordinates correspond to upper left and lower right points of the zone and ''repeats'' is optional number of iterations. You can either specify ''zone_ids'' or ''zone_coordinates'', if you specify both then only ''zone_ids'' would be used
 |-
 | ''afterCleaning'' (string) || Defines where the device should go when finishes, possible values ''Base'', ''Stop'' or any pre-saved Goto Point name. This is optional
 |-
@@ -81,10 +102,17 @@ rowspan="3"| ''segmented_cleanup'' || ''segment_ids'' (array of strings or ints)
 |-
 | ''afterCleaning'' (string) || Defines where the device should go when finishes, possible values ''Base'', ''Stop'' or any pre-saved Goto Point name. This is optional
 |-
-| ''go_to'' || ''spot_id'' (string) || Sends the device to the specified pre-saved spot location || <pre>{
+rowspan="2"| ''go_to'' || ''spot_id'' (string) || Sends the device to the specified pre-saved spot location ||rowspan="2"|<pre>{
 "command": "go_to",
 "spot_id": "Somewhere"
 }</pre>
+OR
+<pre>{
+"command": "go_to",
+"spot_coordinates": {"x": 123, "y": 123}
+}</pre>
+|-
+| ''spot_coordinates'' (object) || Alternative way to specify target to go to, you don't need to have a predefined spot to use this. Just drop an object like ''{"x1": 123, "y1": 123}'' and you are ready to go.  You can either specify ''spot_id'' or ''spot_coordinates'', if you specify both then only ''spot_id'' would be used
 |-
 | ''reset_consumable'' || ''consumable'' (string) || Reset specified consumable, which can be one of ''main_brush_work_time'', ''side_brush_work_time'', ''filter_work_time'' or ''sensor_dirty_time'' || <pre>{
 "command": "reset_consumable",
