@@ -10,6 +10,7 @@
     * [from binary archive](#install-from-binary-archive)
 6. [Installation complete](#installation-complete)
 7. [(Optional) Install different language sound pack](#optional-install-different-language-sound-pack)
+8. [(Optional) Deploy a Telegram Bot to control your vacuum and receive any related events](#optional-deploy-a-telegram-bot-to-control-your-vacuum-and-receive-any-related-events)
 
 ## Overview
 
