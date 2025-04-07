@@ -102,3 +102,20 @@ After device reboots, you should be able to see Valetudo webGUI at http://your-v
 ## (Optional) Install different language sound pack
 
 You can install a different [language pack](https://vacuumz.info/download/voice/s5/) within the webGUI on the "Sound & Voice" page.
+
+## (Optional) Deploy a Telegram Bot to control your vacuum and receive any related events
+Valetudo can notify you on each event occurring on your Vacuum like cleaning, docking, battery discharge percentage... This behavior leverage "BogFather" Telegram bot.
+
+To enable it, follow the following instructions:
+* Login on Telegram and reach "BotFather" in PM as you will do it with a normal user
+* Create a new private bot dedicated to your vacuum by sending to "BotFather" the following command `/newbot`and give it an explicit name
+* Once created, copy the generated token given by "BotFather" and save it in safe place
+* Go on the Valutedo WebGui > Parameters > Telegram Bot and then filled the following fields: _HTTP Api Token_: with those provided by "BotFather and _Bot Password:_ define a strong password to protect your bot to be reached and used by someone else
+* Click on "Save" button. Then "Telegram status" should show "Telegram bot connected as <name_of_your_created_bot>"
+* Go back on Telegram and reach your bot in PM. Send it the following command "`/setme <bot_password_defined_in_valetudo_webgui>`. The bot will answer you "Authorized client..."
+* Send it the following command "`/start`" and the bot will propose you all the available commands for your vacuum and show you the different notifications 
+
+
+
+
+
