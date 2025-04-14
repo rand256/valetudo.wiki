@@ -105,16 +105,17 @@ After device reboots, you should be able to see Valetudo webGUI at http://your-v
 You can install a different [language pack](https://vacuumz.info/download/voice/s5/) within the webGUI on the "Sound & Voice" page.
 
 ## (Optional) Deploy a Telegram Bot to control your vacuum and receive any related events
-Valetudo can notify you on each event occurring on your Vacuum like cleaning, docking, battery discharge percentage... This behavior leverage "BogFather" Telegram bot.
+Valetudo can notify you via Telegram about each event occurring on your Vacuum like cleaning, docking, battery discharge percentage and so on. You can also control your Vacuum using a Telegram Bot too: i.e. start a new cleaning and even check how it's going by requesting a current map state that your bot can send you as a simple picture.
 
-To enable it, follow the following instructions:
-* Login on Telegram and reach "BotFather" in PM as you will do it with a normal user
-* Create a new private bot dedicated to your vacuum by sending to "BotFather" the following command `/newbot`and give it an explicit name
-* Once created, copy the generated token given by "BotFather" and save it in safe place
-* Go on the Valutedo WebGui > Parameters > Telegram Bot and then filled the following fields: _HTTP Api Token_: with those provided by "BotFather and _Bot Password:_ define a strong password to protect your bot to be reached and used by someone else
-* Click on "Save" button. Then "Telegram status" should show "Telegram bot connected as <name_of_your_created_bot>"
-* Go back on Telegram and reach your bot in PM. Send it the following command "`/setme <bot_password_defined_in_valetudo_webgui>`. The bot will answer you "Authorized client..."
-* Send it the following command "`/start`" and the bot will propose you all the available commands for your vacuum and show you the different notifications 
+To enable the bot, follow the following instructions:
+* Login on Telegram and reach "BotFather" overseer bot in PM as you do it with a normal user;
+* Create a new private bot for your vacuum by sending the `/newbot` command to "BotFather" and specify a new name for your own bot;
+* Once your bot is created, copy the special token "BotFather" will provide you with;
+* Go to Valutedo Web GUI > Parameters > Telegram Bot and fill the following fields:
+* * _HTTP Api Token_ - copy the token you got from "BotFather" here;
+* * _Bot Password:_ - define your own password here, so your bot can't be used by someone else.
+* Click on "Save" button and check that "Telegram status" shows you "Telegram bot connected as <name_of_your_bot>";
+* Go back to Telegram app and reach your new bot in PM. Send it the `/setme <your password>` command, and the bot will answer with "Authorized client..." message. Now you can send the `/start` command to see all available commands and options.
 
 
 
